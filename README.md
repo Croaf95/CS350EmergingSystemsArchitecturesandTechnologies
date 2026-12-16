@@ -222,4 +222,4 @@ Together, these projects demonstrated that software engineering involves more th
 
 As I continue working toward my bachelor's degree in computer science with a concentration in software engineering, I want to build on these experiences and continue developing my technical abilities.
 
-I am confident in my ability to learn quickly, pay attention
+I am confident in my ability to learn quickly, and have a high attention to detail.
